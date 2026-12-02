@@ -1,0 +1,9 @@
+{
+  "name": "directorio-centros-once",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Directorio de centros: importa un JSON y busca desde el navegador",
+  "scripts": {
+    "build": "node build.js"
+  }
+}
